@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "152945485651",
+    "project_id": "eufy-robo-rally",
+    "storage_bucket": "eufy-robo-rally.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:152945485651:android:11815e3527c3db4b6ce3a6",
+        "android_client_info": {
+          "package_name": "com.createdbycatalyst.eufyroborally"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPMC6SCPoBgR2_34Yempick5pGFt8qUpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
